@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GRADE CALCULATOR NI KYLE</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>GRADE CALCULATOR</h1>
+            <p>by: Kyle Pogi</p>
+        </header>
+
+        <main>
+            <div class="input-group">
+                <label for="prelims">Prelims (20%)</label>
+                <input type="number" id="prelims" step="0.01" placeholder="Enter prelims grade">
+            </div>
+
+            <div class="input-group">
+                <label for="midterms">Midterms (20%)</label>
+                <input type="number" id="midterms" step="0.01" placeholder="Enter midterm grade">
+            </div>
+
+            <div class="input-group">
+                <label for="prefinals">Pre-Finals (20%)</label>
+                <input type="number" id="prefinals" step="0.01" placeholder="Enter pre-finals grade">
+            </div>
+
+            <div class="input-group">
+                <label for="finals">Finals (40%)</label>
+                <input type="number" id="finals" step="0.01" placeholder="Enter finals grade">
+            </div>
+
+            <button class="btn-primary" id="calculate-btn">Calculate Grade</button>
+            <button class="btn-secondary" id="clear-btn">Clear</button>
+
+            <div class="result-card" id="result-card">
+                <span class="result-label">Final Grade</span>
+                <span class="result-value" id="final-grade-val">0.00</span>
+                <span id="status-badge"></span>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
